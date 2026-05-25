@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Tags -->
+  <title>Signature Developerz | Immersive Web & App Development Studio</title>
+  <meta name="description" content="Signature Developerz is a next-generation web and app development agency by Signature Groups 2025. Founded by Joel Thomas, we build award-winning digital experiences.">
+  <meta name="keywords" content="web development, app development, digital marketing, brand building, Joel Thomas, Signature Groups 2025, portfolio, interactive web studio">
+  <link rel="canonical" href="https://signaturedeveloperz.com">
+  
+  <!-- Styling -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Custom Trailing Cursor -->
+  <div class="custom-cursor" id="custom-cursor"></div>
+  <div class="custom-cursor-follower" id="custom-cursor-follower"></div>
+
+  <!-- Background WebGL Canvas -->
+  <canvas id="canvas-background"></canvas>
+
+  <!-- Navigation Menu Overlay -->
+  <nav class="nav-overlay" id="nav-overlay" aria-hidden="true">
+    <div class="nav-overlay-content">
+      <div class="nav-links">
+        <a href="#hero" class="nav-link-item interactive" id="menu-link-home">
+          <span>Home</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+        <a href="#services" class="nav-link-item interactive" id="menu-link-services">
+          <span>Services</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+        <a href="#portfolio" class="nav-link-item interactive" id="menu-link-portfolio">
+          <span>Projects</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+        <a href="#founder" class="nav-link-item interactive" id="menu-link-founder">
+          <span>Founder</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+        <a href="#contact" class="nav-link-item interactive" id="menu-link-contact">
+          <span>Contact</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+      
+      <div class="nav-overlay-info">
+        <div class="nav-info-section">
+          <span class="mono">Signature Groups 2025</span>
+          <p>Shaping the digital sphere through interactive mastery and immersive design.</p>
+        </div>
+        <div class="nav-info-section">
+          <span class="mono">Reach Us</span>
+          <p>hello@signaturegroups.com<br>+1 (555) 901-2025</p>
+          <div class="nav-socials">
+            <a href="#" class="interactive">TW</a>
+            <a href="#" class="interactive">LI</a>
+            <a href="#" class="interactive">IG</a>
+            <a href="#" class="interactive">DR</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Global Header -->
+  <header id="global-header">
+    <div class="container nav-container">
+      <a href="#hero" class="logo interactive" id="nav-logo" aria-label="Signature Developerz Home">
+        <div class="logo-icon"></div>
+        <div class="logo-text">SIGNATURE</div>
+      </a>
+      
+      <div class="nav-controls">
+        <!-- Sound control (equalizer bars) -->
+        <button class="sound-toggle interactive" id="sound-control" aria-label="Toggle background ambience audio">
+          <span class="sound-bar"></span>
+          <span class="sound-bar"></span>
+          <span class="sound-bar"></span>
+          <span class="sound-bar"></span>
+          <span class="sound-bar"></span>
+        </button>
+        
+        <!-- Let's Talk call to action -->
+        <a href="#contact" class="btn-talk interactive" id="cta-talk-header">
+          <span>Let's talk</span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+        
+        <!-- Hamburger Menu toggle -->
+        <button class="menu-toggle interactive" id="menu-toggle-btn" aria-label="Open menu" aria-expanded="false">
+          <span class="menu-btn-text" id="menu-btn-text">Menu</span>
+          <div class="burger">
+            <span id="burger-line-1"></span>
+            <span id="burger-line-2"></span>
+          </div>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section: Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-glows">
+        <div class="glow-blob glow-1"></div>
+        <div class="glow-blob glow-2"></div>
+        <div class="glow-blob glow-3"></div>
+      </div>
+      <canvas id="hero-3d-canvas"></canvas>
+      <div class="container hero-content">
+        <div class="hero-meta">
+          <span class="mono">Signature Developerz</span>
+          <span class="hero-line"></span>
+          <span class="mono">Est. 2025</span>
+        </div>
+        
+        <h1 class="hero-title" id="main-hero-title">
+          <span>Crafting next-gen</span>
+          <span class="outline-text">immersive web &</span>
+          <span>app experiences</span>
+        </h1>
+        
+        <div class="hero-footer">
+          <p class="hero-desc">We combine dynamic motion, canvas interaction, and technical artistry to create digital landscapes that tell memorable brand stories.</p>
+          <div class="hero-scroll">
+            <span class="mono">explore</span>
+            <div class="scroll-line-container">
+              <span class="scroll-line"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Agency Reel -->
+    <section class="reel-section" id="reel">
+      <div class="container">
+        <div class="reel-grid">
+          <div class="reel-info">
+            <div class="section-label">
+              <span class="line"></span>
+              <span class="mono">Creative Production</span>
+            </div>
+            <h2>Bold Ideas, Brought to Life.</h2>
+            <p>Signature Developerz builds high-fidelity digital solutions. Avoiding templates, we construct unique, fast-loading visual journeys from the ground up. Whether it is a full-scale web framework or high-concept app design, we specialize in making technology feel natural.</p>
+            <a href="#services" class="btn-secondary interactive">
+              <span>View Capabilities</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+          
+          <div class="reel-video-container tilt-interactive drag-interactive" id="showcase-reel-panel">
+            <div class="reel-video-bg">
+              <div class="reel-video-meta">
+                <span class="mono">01 // REEL</span>
+                <div class="reel-video-lines">
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+              <button class="play-button interactive" id="play-reel-btn" aria-label="Play show reel video">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </button>
+              <div class="reel-video-meta">
+                <span class="mono">Signature Groups</span>
+                <span class="mono">Play</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Services -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="services-header">
+          <div class="section-label">
+            <span class="line"></span>
+            <span class="mono">What We Do</span>
+          </div>
+          <h2>Our Core Capabilities</h2>
+          <p>We leverage cutting-edge front-end design, modular application architectures, and robust brand identities to push boundaries.</p>
+        </div>
+        
+        <div class="services-list">
+          <!-- Card 1 -->
+          <div class="service-card tilt-interactive" id="service-web">
+            <div>
+              <span class="service-num">01 // WEB</span>
+              <div class="service-content">
+                <h3>Web Development</h3>
+                <p>Developing bespoke, lightning-fast static pages, corporate environments, and high-performance WebGL platforms that run seamlessly on all screen sizes.</p>
+              </div>
+            </div>
+            <div class="service-footer">
+              <div class="service-tags">
+                <span class="service-tag">NextJS</span>
+                <span class="service-tag">WebGL</span>
+                <span class="service-tag">GSAP</span>
+              </div>
+              <div class="service-arrow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Card 2 -->
+          <div class="service-card tilt-interactive" id="service-app">
+            <div>
+              <span class="service-num">02 // APP</span>
+              <div class="service-content">
+                <h3>App Development</h3>
+                <p>Building high-fidelity iOS and Android solutions with modular codebases, smooth animation interfaces, and offline capabilities.</p>
+              </div>
+            </div>
+            <div class="service-footer">
+              <div class="service-tags">
+                <span class="service-tag">Flutter</span>
+                <span class="service-tag">React Native</span>
+                <span class="service-tag">Swift</span>
+              </div>
+              <div class="service-arrow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Card 3 -->
+          <div class="service-card tilt-interactive" id="service-marketing">
+            <div>
+              <span class="service-num">03 // MKTG</span>
+              <div class="service-content">
+                <h3>Digital Marketing</h3>
+                <p>Targeting audiences through data-driven SEO optimizations, strategic search engine campaigns, and performance tracking models.</p>
+              </div>
+            </div>
+            <div class="service-footer">
+              <div class="service-tags">
+                <span class="service-tag">SEO</span>
+                <span class="service-tag">Analytics</span>
+                <span class="service-tag">Social Growth</span>
+              </div>
+              <div class="service-arrow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Card 4 -->
+          <div class="service-card tilt-interactive" id="service-branding">
+            <div>
+              <span class="service-num">04 // BRAND</span>
+              <div class="service-content">
+                <h3>Brand Building</h3>
+                <p>Creating complete corporate identities including custom design guidelines, logo structures, and tailored copy guidelines.</p>
+              </div>
+            </div>
+            <div class="service-footer">
+              <div class="service-tags">
+                <span class="service-tag">Identity</span>
+                <span class="service-tag">Logo Design</span>
+                <span class="service-tag">Guidelines</span>
+              </div>
+              <div class="service-arrow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Portfolio -->
+    <section class="portfolio-section" id="portfolio">
+      <div class="container">
+        <div class="portfolio-header">
+          <div>
+            <div class="section-label">
+              <span class="line"></span>
+              <span class="mono">Case Studies</span>
+            </div>
+            <h2>Featured Work</h2>
+          </div>
+          <p>A selection of immersive digital experiences designed and executed with precision.</p>
+        </div>
+        
+        <div class="portfolio-grid">
+          <!-- Project 1 -->
+          <a href="#" class="portfolio-item interactive" id="project-oryzo">
+            <div class="portfolio-img-wrapper">
+              <img src="assets/project_oryzo.png" alt="Oryzo AI Project Mockup" class="portfolio-img">
+            </div>
+            <div class="portfolio-meta">
+              <div class="portfolio-info">
+                <h3>Oryzo AI</h3>
+                <p>WebGL Development, Three.js Interaction</p>
+              </div>
+              <span class="portfolio-year">2026</span>
+            </div>
+          </a>
+          
+          <!-- Project 2 -->
+          <a href="#" class="portfolio-item interactive" id="project-nova">
+            <div class="portfolio-img-wrapper">
+              <img src="assets/project_nova.png" alt="Nova App Suite Mockup" class="portfolio-img">
+            </div>
+            <div class="portfolio-meta">
+              <div class="portfolio-info">
+                <h3>Nova App Suite</h3>
+                <p>Mobile App Design, Cross-Platform Launch</p>
+              </div>
+              <span class="portfolio-year">2025</span>
+            </div>
+          </a>
+          
+          <!-- Project 3 -->
+          <a href="#" class="portfolio-item interactive" id="project-aura">
+            <div class="portfolio-img-wrapper">
+              <img src="assets/project_aura.png" alt="Aura Branding Mockup" class="portfolio-img">
+            </div>
+            <div class="portfolio-meta">
+              <div class="portfolio-info">
+                <h3>Aura Identity</h3>
+                <p>Digital Branding, Creative Guidelines</p>
+              </div>
+              <span class="portfolio-year">2025</span>
+            </div>
+          </a>
+          
+          <!-- Project 4 -->
+          <a href="#" class="portfolio-item interactive" id="project-vanguard">
+            <div class="portfolio-img-wrapper">
+              <img src="assets/project_vanguard.png" alt="Vanguard Campaign Mockup" class="portfolio-img">
+            </div>
+            <div class="portfolio-meta">
+              <div class="portfolio-info">
+                <h3>Vanguard Performance</h3>
+                <p>SEO Strategy, Digital Campaign</p>
+              </div>
+              <span class="portfolio-year">2025</span>
+            </div>
+          </a>
+        </div>
+        
+        <div class="portfolio-footer">
+          <a href="#" class="btn-secondary interactive" id="all-work-btn">
+            <span>Explore All Work</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Founder & Vision -->
+    <section class="founder-section" id="founder">
+      <div class="container">
+        <div class="founder-grid">
+          <blockquote class="founder-quote">
+            "Technology is empty without human artistry. We build virtual spaces that do not just perform, but <span class="highlight">resonate.</span>"
+          </blockquote>
+          
+          <div class="founder-info">
+            <div class="section-label">
+              <span class="line"></span>
+              <span class="mono">The Founder & Vision</span>
+            </div>
+            <h4>Joel Thomas</h4>
+            <span class="title">Founder, Signature Developerz</span>
+            
+            <p>Under the banner of Signature Groups 2025, Joel Thomas founded Signature Developerz to challenge the boundaries of contemporary web and application structures. The studio functions as a highly technical, design-driven workshop.</p>
+            <p>Our philosophy focuses on absolute performance, curated typography, and organic client relationships. Every release is treated as a modern digital sculpture—functional, swift, and engaging.</p>
+            
+            <div class="founder-signature">JOEL THOMAS // FOUNDER</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section: Footer -->
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="contact-section">
+          <div class="section-label">
+            <span class="line"></span>
+            <span class="mono">Collaboration</span>
+          </div>
+          <h2>Let's build something signature.</h2>
+          <p>Ready to start a new project or explore digital growth? Reach out and we'll reply within one business day.</p>
+          
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <input type="text" id="form-name" class="form-input interactive" placeholder=" " required>
+              <label for="form-name" class="form-label">Your Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="form-email" class="form-input interactive" placeholder=" " required>
+              <label for="form-email" class="form-label">Email Address</label>
+            </div>
+            <div class="form-group">
+              <textarea id="form-message" class="form-input interactive" placeholder=" " rows="3" required></textarea>
+              <label for="form-message" class="form-label">Tell Us About Your Project</label>
+            </div>
+            <button type="submit" class="btn-submit interactive" id="form-submit-btn">
+              <span>Send Message</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+            <div class="form-status" id="form-status-msg"></div>
+          </form>
+        </div>
+        
+        <div class="footer-info">
+          <div class="newsletter-box">
+            <h4>Join our newsletter</h4>
+            <p>Get insights on modern web development, motion design trends, and app architectures directly in your inbox.</p>
+            <form class="newsletter-form" id="newsletter-form">
+              <input type="email" class="newsletter-input interactive" id="newsletter-email" placeholder="Your email address" required>
+              <button type="submit" class="newsletter-btn interactive" id="newsletter-submit-btn" aria-label="Subscribe to newsletter">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </button>
+            </form>
+          </div>
+          
+          <div class="nav-info-section">
+            <span class="mono">Signature Groups 2025</span>
+            <p>Joel Thomas, Founder<br>Leading development and marketing innovation.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-meta">
+        <div class="footer-links">
+          <a href="#services" class="interactive">Services</a>
+          <a href="#portfolio" class="interactive">Projects</a>
+          <a href="#founder" class="interactive">Founder</a>
+          <a href="#contact" class="interactive">Contact</a>
+        </div>
+        <div class="copyright">
+          &copy; 2026 SIGNATURE DEVELOPERZ. BY SIGNATURE GROUPS 2025. ALL RIGHTS RESERVED.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/canvas.js"></script>
+  <script src="js/hero3d.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
